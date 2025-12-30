@@ -21,7 +21,6 @@ import java.util.Map;
 public class Activity {
     private String id;
     private String userId;
-    @Enumerated(EnumType.STRING)
     private ActivityType type;
     private Integer duration; // in minutes
     private Integer caloriesBurned;
